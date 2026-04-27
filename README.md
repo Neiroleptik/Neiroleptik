@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Neiroleptik/Neiroleptik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1>Neiroleptik</h1>
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Neiroleptik&show_icons=true&theme=dark&hide_border=true&border_radius=12" alt="GitHub Stats" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>Languages</h2>
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="90" alt="Python" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" height="90" alt="Rust" />
+</p>
+
+<br>
+
+<h3>📫 Contact</h3>
+
+<p>
+  <a href="mailto:0xNeiro@gmail.com">0xNeiro@gmail.com</a>
+</p>
+
+</div>

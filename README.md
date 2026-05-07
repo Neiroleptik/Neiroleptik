@@ -3,7 +3,7 @@
 <h1>Neiroleptik</h1>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Neiroleptik&show_icons=true&theme=dark&hide_border=true&border_radius=12" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Neiroleptik&show_icons=true&theme=dark&hide_border=true&border_radius=12" alt="GitHub Stats" />
 </p>
 
 <h2>Languages</h2>
